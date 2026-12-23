@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://hemaqq126-cmd.github.io/arabiytek/sitemap.xml
+Sitemap: https://arabiytek.vercel.app/sitemap.xml
