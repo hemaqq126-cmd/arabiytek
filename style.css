@@ -121,3 +121,14 @@ details p{margin:10px 0 0;color:#394446}
   th,td{padding:8px 9px}
   body{font-size:16.5px}
 }
+
+/* answer-first block + model hubs */
+.answer h2.q{font-size:18px;margin:0 0 10px;color:var(--accent-ink);letter-spacing:0}
+.answer p.direct{margin:0 0 14px;font-weight:600;font-size:17px;color:#1b2628;line-height:1.85}
+.model-tag{font-size:14px;color:var(--muted);margin:0 0 10px}
+.model-tag a{color:var(--accent-ink)}
+ul.queries{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 18px 14px 18px;list-style:none}
+ul.queries li{padding-inline-start:22px;position:relative;color:#33403f}
+ul.queries li:before{content:"⌕";position:absolute;inset-inline-start:0;color:var(--accent);opacity:.7}
+ul.queries{margin-bottom:0;padding-bottom:16px}
+.checklist ul{margin-bottom:0}
